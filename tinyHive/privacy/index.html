@@ -5,18 +5,32 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Tiny Hive Privacy Policy</title>
 <style>
-*{box-sizing:border-box}body{margin:0;background:#f9f7ef;color:#143a2f;font:17px/1.6 system-ui,sans-serif}main{max-width:740px;margin:auto;padding:32px 6% 72px;padding-inline:min(6vw,42px)}header{display:flex;justify-content:space-between;border-bottom:1px solid #b39249;padding-bottom:20px}h1,h2{line-height:1.2;text-wrap:balance}h1{font:600 clamp(28px,6vw,44px)/1.12 Georgia,serif}h2{margin:1.65em 0 .45em;font-size:1.3em}p{margin:.7em 0}a{color:#186445;text-underline-offset:.2em;overflow-wrap:anywhere}header strong{letter-spacing:.06em}h1+p{color:#79511c;font-size:15px}
-@media(prefers-color-scheme:dark){body{background:#0d281f;color:#fff4d7}a,h1+p{color:#ffcf70}}
-
-html:lang(ru) #en,html:lang(en) #ru{display:none}
-
-html:lang(ru) #en,html:lang(en) #ru{display:none}
+* { box-sizing: border-box }
+body { margin: 0; background: #f9f7ef; color: #143a2f; font: 17px/1.6 system-ui, sans-serif }
+main { max-width: 740px; margin: auto; padding: 32px min(6%, 44px) 72px }
+h1, h2 { line-height: 1.2; text-wrap: balance }
+h1 { font-size: clamp(1.7rem, 5vw, 2.3rem); margin-bottom: .4em }
+h2 { font-size: 1.3rem; margin-top: 1.6em }
+a, h1 + p { color: #81500a }
+a { overflow-wrap: anywhere; text-underline-offset: .16em }
+address { margin-top: 2em; font-style: normal }
+@media (prefers-color-scheme: dark) {
+  body { background: #0d281f; color: #fff4d7 }
+  a, h1 + p { color: #ffcf70 }
+}
+article { display: none }
+html:lang(en) #en, html:lang(ru) #ru, html:lang(es) #es, html:lang(de) #de,
+html:lang(fr) #fr, html:lang(pt) #pt-BR,
+html:lang(ja) #ja, html:lang(ko) #ko, html:lang(it) #it { display: block }
 </style>
 <script>
 const languages = navigator.languages?.length ? navigator.languages : [navigator.language];
-const lang = languages.map(code => code.toLowerCase().split('-')[0]).find(code => code === 'ru' || code === 'en') || 'en';
-document.documentElement.lang = lang;
-if (lang === 'ru') document.title = 'Политика конфиденциальности Tiny Hive';
+const lang = languages.map(code => code.toLowerCase().split('-')[0])
+  .find(code => ['ru','en','es','de','fr','pt','ja','ko','it'].includes(code)) || 'en';
+document.documentElement.lang = lang === 'pt' ? 'pt-BR' : lang;
+document.addEventListener('DOMContentLoaded', () => {
+  document.title = document.getElementById(document.documentElement.lang).querySelector('h1').textContent;
+});
 </script>
 </head>
 <body>
@@ -56,6 +70,132 @@ if (lang === 'ru') document.title = 'Политика конфиденциаль
 <p>Если вы напишете разработчику, он получит ваш адрес, текст и вложения. Они используются для ответа и решения вопроса. Разработчик хранит переписку и свои копии отзывов, пока они нужны для этой цели или пока этого требует закон. Не прикладывайте лишние личные сведения.</p>
 <p>Для вопросов о конфиденциальности, доступа к вашим обращениям, их исправления или удаления свяжитесь с разработчиком. Если обработка основана на согласии, его можно отозвать по тому же адресу.</p>
 <p>Олег Соловьев</p>
+<p><a href="mailto:oleg.v.soloviev@gmail.com">oleg.v.soloviev@gmail.com</a></p>
+</article>
+<article id="es" lang="es">
+<h1>Política de privacidad de Tiny Hive</h1>
+<p>21 de diciembre de 2026</p>
+<p>Tiny Hive y su widget funcionan sin cuenta. El juego no envía tus partidas ni estadísticas de juego al desarrollador. No contiene anuncios ni herramientas de análisis de terceros y no rastrea tu actividad en otras aplicaciones o sitios web.</p>
+<h2>Qué se guarda en tu dispositivo</h2>
+<p>Para que puedas continuar la partida, Tiny Hive guarda tus colmenas, los nombres y la historia de las colonias, los álbumes, los logros, la hora del último guardado y tus ajustes. Conserva una copia de seguridad local para recuperar el progreso. Puedes usar nombres ficticios para evitar incluir datos personales.</p>
+<h2>Widget y notificaciones</h2>
+<p>El juego guarda una imagen de tu colmena y una copia de los datos necesarios para simular las colonias en un espacio del dispositivo compartido con el widget. Quien vea tu pantalla podría ver los nombres de las colonias y los eventos. Puedes quitar el widget sin eliminar el juego.</p>
+<p>Los recordatorios están desactivados de forma predeterminada. Si los activas, el juego te pedirá permiso y programará notificaciones en tu dispositivo. Puedes desactivarlos en el calendario de la colonia. Para retirar el permiso, ve a Ajustes → Notificaciones → Tiny Hive.</p>
+<h2>Conservación y eliminación</h2>
+<p>Los datos locales se conservan entre partidas. Para borrarlos, elige Eliminar app en los ajustes de almacenamiento del dispositivo. Desinstalar la app conservando sus documentos y datos no los borra. El desarrollador no tiene ninguna copia para recuperar tu progreso.</p>
+<p>Según tus ajustes, Apple puede incluir los datos del juego en las copias de seguridad del dispositivo. Puedes gestionar las copias existentes por separado en los ajustes de iCloud o en tu ordenador. El juego no sincroniza el progreso entre dispositivos.</p>
+<h2>Contacto y derechos</h2>
+<p>Si escribes al desarrollador, recibirá tu dirección de correo, el mensaje y los adjuntos. Los usará para responder y atender tu solicitud. Conservará la correspondencia y sus copias de tus comentarios durante el tiempo necesario para ese fin o el que exija la ley. Evita enviar datos personales innecesarios.</p>
+<p>Contacta con el desarrollador si tienes preguntas sobre privacidad o quieres acceder a tu correspondencia, corregirla o eliminarla. Cuando el tratamiento se base en tu consentimiento, puedes retirarlo escribiendo a la misma dirección.</p>
+<p>Oleg Soloviev</p>
+<p><a href="mailto:oleg.v.soloviev@gmail.com">oleg.v.soloviev@gmail.com</a></p>
+</article>
+<article id="de" lang="de">
+<h1>Datenschutzerklärung für Tiny Hive</h1>
+<p>21. Dezember 2026</p>
+<p>Tiny Hive und das Widget funktionieren ohne Konto. Das Spiel übermittelt dem Entwickler weder Spielstände noch Spielstatistiken. Es enthält keine Werbung oder Analysedienste Dritter und verfolgt deine Aktivitäten nicht über Apps oder Websites hinweg.</p>
+<h2>Daten auf deinem Gerät</h2>
+<p>Damit du weiterspielen kannst, speichert Tiny Hive deine Bienenstöcke, die Namen und die Geschichte deiner Völker, Alben, Erfolge, den Zeitpunkt der letzten Speicherung und deine Einstellungen. Eine lokale Sicherungskopie hilft, deinen Spielstand wiederherzustellen. Mit erfundenen Namen vermeidest du persönliche Angaben.</p>
+<h2>Widget und Mitteilungen</h2>
+<p>Das Spiel legt ein Bild deines Bienenstocks und eine Kopie der für die Simulation benötigten Daten in einem gemeinsamen Speicherbereich von App und Widget auf deinem Gerät ab. Wer deinen Bildschirm sieht, kann möglicherweise die Namen deiner Völker und Ereignisse lesen. Du kannst das Widget entfernen, ohne das Spiel zu löschen.</p>
+<p>Erinnerungen sind zunächst deaktiviert. Wenn du sie aktivierst, bittet das Spiel um Erlaubnis und plant Mitteilungen auf deinem Gerät. Du kannst Erinnerungen im Kalender des Volkes deaktivieren. Die Berechtigung kannst du unter Einstellungen → Mitteilungen → Tiny Hive entziehen.</p>
+<h2>Aufbewahrung und Löschung</h2>
+<p>Die lokalen Daten bleiben nach dem Spielen erhalten. Wähle in den Speichereinstellungen deines Geräts „App löschen“, um sie zu entfernen. Beim Auslagern der App bleiben Dokumente und Daten erhalten. Der Entwickler hat keine Kopie, mit der er deinen Spielstand wiederherstellen könnte.</p>
+<p>Je nach Einstellungen kann Apple Spieldaten in Gerätesicherungen aufnehmen. Vorhandene Sicherungen kannst du in den iCloud-Einstellungen oder auf deinem Computer separat verwalten. Das Spiel selbst synchronisiert den Spielstand nicht zwischen Geräten.</p>
+<h2>Rückmeldungen und deine Rechte</h2>
+<p>Wenn du dem Entwickler eine E-Mail schickst, erhält er deine E-Mail-Adresse, Nachricht und Anhänge. Er verwendet sie, um zu antworten und dein Anliegen zu bearbeiten. Er bewahrt die Korrespondenz und eigene Kopien deiner Rückmeldungen so lange auf, wie es dafür nötig oder gesetzlich vorgeschrieben ist. Bitte sende keine unnötigen persönlichen Daten.</p>
+<p>Bei Fragen zum Datenschutz oder um deine Korrespondenz einzusehen, berichtigen oder löschen zu lassen, wende dich an den Entwickler. Soweit die Verarbeitung auf deiner Einwilligung beruht, kannst du diese unter derselben Adresse widerrufen.</p>
+<p>Oleg Soloviev</p>
+<p><a href="mailto:oleg.v.soloviev@gmail.com">oleg.v.soloviev@gmail.com</a></p>
+</article>
+<article id="fr" lang="fr">
+<h1>Politique de confidentialité de Tiny Hive</h1>
+<p>21 décembre 2026</p>
+<p>Tiny Hive et son widget fonctionnent sans compte. Le jeu ne transmet au développeur ni vos sauvegardes ni vos statistiques de jeu. Il ne contient ni publicité ni outil d’analyse tiers et ne suit pas votre activité sur d’autres apps ou sites web.</p>
+<h2>Données conservées sur votre appareil</h2>
+<p>Pour vous permettre de reprendre la partie, Tiny Hive enregistre vos ruches, les noms et l’histoire de vos colonies, les albums, les succès, l’heure de la dernière sauvegarde et vos réglages. Une copie de secours locale permet de récupérer votre progression. Vous pouvez choisir des noms fictifs pour éviter de saisir des données personnelles.</p>
+<h2>Widget et notifications</h2>
+<p>Le jeu place une image de votre ruche et une copie des données nécessaires à la simulation dans un espace partagé par l’app et le widget sur votre appareil. Toute personne qui voit votre écran peut voir les noms des colonies et les événements. Vous pouvez retirer le widget sans supprimer le jeu.</p>
+<p>Les rappels sont désactivés par défaut. Si vous les activez, le jeu demande votre autorisation et programme des notifications sur votre appareil. Vous pouvez désactiver les rappels dans le calendrier de la colonie. Pour retirer votre autorisation, ouvrez Réglages → Notifications → Tiny Hive.</p>
+<h2>Conservation et suppression</h2>
+<p>Les données locales sont conservées entre les sessions. Pour les effacer, choisissez « Supprimer l’app » dans les réglages de stockage de votre appareil. Décharger l’app conserve les documents et les données. Le développeur ne dispose d’aucune copie pour restaurer votre progression.</p>
+<p>Selon vos réglages, Apple peut inclure les données du jeu dans les sauvegardes de votre appareil. Vous pouvez gérer séparément les sauvegardes existantes dans les réglages iCloud ou sur votre ordinateur. Le jeu lui-même ne synchronise pas votre progression entre appareils.</p>
+<h2>Commentaires et droits</h2>
+<p>Si vous écrivez au développeur, il reçoit votre adresse électronique, votre message et les pièces jointes. Il les utilise pour vous répondre et traiter votre demande. Il conserve les échanges et ses copies de vos commentaires pendant la durée nécessaire à cette fin ou imposée par la loi. Évitez de transmettre des données personnelles inutiles.</p>
+<p>Contactez le développeur pour toute question sur la confidentialité ou pour accéder à vos échanges, les rectifier ou les faire supprimer. Lorsque le traitement repose sur votre consentement, vous pouvez le retirer à la même adresse.</p>
+<p>Oleg Soloviev</p>
+<p><a href="mailto:oleg.v.soloviev@gmail.com">oleg.v.soloviev@gmail.com</a></p>
+</article>
+<article id="pt-BR" lang="pt-BR">
+<h1>Política de privacidade do Tiny Hive</h1>
+<p>21 de dezembro de 2026</p>
+<p>O Tiny Hive e o widget funcionam sem conta. O jogo não envia partidas salvas nem estatísticas de jogo ao desenvolvedor. Não há anúncios nem ferramentas de análise de terceiros. O jogo não rastreia sua atividade em outros apps ou sites.</p>
+<h2>O que fica no seu dispositivo</h2>
+<p>Para que você possa continuar a jogar, o Tiny Hive salva suas colmeias, os nomes e o histórico das colônias, os álbuns, as conquistas, a hora do último salvamento e seus ajustes. O jogo mantém uma cópia de segurança local para recuperar seu progresso. Você pode usar nomes fictícios para evitar incluir dados pessoais.</p>
+<h2>Widget e notificações</h2>
+<p>O jogo armazena uma imagem da colmeia e uma cópia dos dados necessários para simular as colônias em um espaço compartilhado pelo app e pelo widget no dispositivo. Quem vir sua tela poderá ver nomes de colônias e eventos. Você pode remover o widget sem apagar o jogo.</p>
+<p>Os lembretes vêm desativados. Ao ativá-los, o jogo pede permissão e agenda notificações no dispositivo. Você pode desativar os lembretes no calendário da colônia. Para revogar a permissão, acesse Ajustes → Notificações → Tiny Hive.</p>
+<h2>Retenção e exclusão</h2>
+<p>Os dados locais permanecem entre as sessões. Para removê-los, escolha “Apagar App” nos ajustes de armazenamento do dispositivo. Desinstalar o app mantendo os documentos e dados não os apaga. O desenvolvedor não tem uma cópia para restaurar seu progresso.</p>
+<p>Dependendo dos ajustes, a Apple pode incluir dados do jogo nos backups do dispositivo. Você pode gerenciar os backups existentes separadamente nos ajustes do iCloud ou no computador. O próprio jogo não sincroniza o progresso entre dispositivos.</p>
+<h2>Comentários e seus direitos</h2>
+<p>Se você enviar um e-mail ao desenvolvedor, ele receberá seu endereço de e-mail, a mensagem e os anexos. Esses dados são usados para responder e atender à sua solicitação. O desenvolvedor mantém a correspondência e as próprias cópias dos comentários pelo tempo necessário para essa finalidade ou pelo prazo exigido por lei. Evite enviar dados pessoais desnecessários.</p>
+<p>Entre em contato com o desenvolvedor para tirar dúvidas sobre privacidade ou acessar, corrigir ou excluir sua correspondência. Quando o tratamento se basear no consentimento, você poderá retirá-lo pelo mesmo endereço.</p>
+<p>Oleg Soloviev</p>
+<p><a href="mailto:oleg.v.soloviev@gmail.com">oleg.v.soloviev@gmail.com</a></p>
+</article>
+<article id="ja" lang="ja">
+<h1>Tiny Hive プライバシーポリシー</h1>
+<p>2026年12月21日</p>
+<p>Tiny Hive とウィジェットはアカウントなしで利用できます。セーブデータやプレイ統計がゲームから開発者に送信されることはありません。広告や第三者の分析ツールは使用せず、他のアプリやウェブサイトをまたいで利用者の行動を追跡することもありません。</p>
+<h2>端末に保存される情報</h2>
+<p>ゲームを続きから遊べるように、巣、蜂群の名前と歴史、アルバム、実績、前回の保存日時、設定を端末に保存します。進行状況を復元するためのバックアップも端末に保存します。個人情報を含めないよう、蜂群には架空の名前を付けることをおすすめします。</p>
+<h2>ウィジェットと通知</h2>
+<p>巣の画像と、蜂群のシミュレーションに必要なデータのコピーは、アプリとウィジェットが共有する端末内の領域に保存されます。画面を見た人に蜂群の名前や出来事が見える場合があります。ゲームを削除せずにウィジェットだけを取り除くことができます。</p>
+<p>リマインダーは初期設定ではオフです。オンにすると、ゲームは許可を求め、端末上で通知を予約します。リマインダーは蜂群のカレンダーでオフにできます。通知の許可を取り消すには、「設定」→「通知」→「Tiny Hive」を開いてください。</p>
+<h2>データの保管と削除</h2>
+<p>端末のデータはゲームを終了した後も残ります。データを消去するには、端末のストレージ設定で「Appを削除」を選びます。「Appを取り除く」を選んだ場合は書類とデータが残ります。開発者は進行状況を復元できるコピーを保有していません。</p>
+<p>設定によっては、Apple が端末のバックアップにゲームデータを含めることがあります。既存のバックアップは iCloud の設定やコンピュータで個別に管理できます。ゲーム自体には端末間で進行状況を同期する機能はありません。</p>
+<h2>お問い合わせと利用者の権利</h2>
+<p>開発者にメールを送ると、メールアドレス、本文、添付ファイルが開発者に届きます。これらの情報は返信とお問い合わせへの対応に使用します。やり取りの記録や開発者の手元にあるご意見のコピーは、対応に必要な期間または法律で定められた期間保管します。不要な個人情報は送信しないでください。</p>
+<p>プライバシーに関するご質問や、やり取りの記録の開示、訂正、削除のご依頼は、下記の開発者宛てにお送りください。同意に基づく処理については、同じ宛先に連絡して同意を撤回できます。</p>
+<p>Oleg Soloviev</p>
+<p><a href="mailto:oleg.v.soloviev@gmail.com">oleg.v.soloviev@gmail.com</a></p>
+</article>
+<article id="ko" lang="ko">
+<h1>Tiny Hive 개인정보 처리방침</h1>
+<p>2026년 12월 21일</p>
+<p>Tiny Hive와 위젯은 계정 없이 사용할 수 있습니다. 게임은 저장 데이터나 플레이 통계를 개발자에게 보내지 않습니다. 광고나 타사 분석 도구를 사용하지 않으며 다른 앱이나 웹사이트에서 사용자의 활동을 추적하지 않습니다.</p>
+<h2>기기에 저장되는 정보</h2>
+<p>게임을 이어서 할 수 있도록 벌집, 봉군의 이름과 기록, 앨범, 업적, 마지막 저장 시각과 설정을 기기에 저장합니다. 진행 상황을 복구하기 위한 백업도 기기에 보관합니다. 개인정보가 포함되지 않도록 봉군에 가상의 이름을 붙이는 것이 좋습니다.</p>
+<h2>위젯과 알림</h2>
+<p>벌집 이미지와 봉군 시뮬레이션에 필요한 데이터 사본을 앱과 위젯이 공유하는 기기 내 저장 공간에 보관합니다. 화면을 볼 수 있는 사람에게 봉군 이름과 사건이 보일 수 있습니다. 게임을 삭제하지 않고 위젯만 제거할 수 있습니다.</p>
+<p>미리 알림은 기본적으로 꺼져 있습니다. 이 기능을 켜면 게임이 권한을 요청하고 기기에서 알림을 예약합니다. 봉군 달력에서 미리 알림을 끌 수 있습니다. 권한을 취소하려면 설정 → 알림 → Tiny Hive로 이동하세요.</p>
+<h2>보관 및 삭제</h2>
+<p>기기에 저장된 데이터는 게임을 종료해도 유지됩니다. 데이터를 지우려면 기기 저장 공간 설정에서 ‘앱 삭제’를 선택하세요. ‘앱 정리하기’를 선택하면 문서 및 데이터가 유지됩니다. 개발자는 진행 상황을 복구할 수 있는 사본을 보유하지 않습니다.</p>
+<p>설정에 따라 Apple이 기기 백업에 게임 데이터를 포함할 수 있습니다. 기존 백업은 iCloud 설정이나 컴퓨터에서 별도로 관리할 수 있습니다. 게임 자체는 기기 간에 진행 상황을 동기화하지 않습니다.</p>
+<h2>의견 및 사용자 권리</h2>
+<p>개발자에게 이메일을 보내면 이메일 주소, 메시지 및 첨부 파일이 전달됩니다. 개발자는 답변과 요청 처리에 이 정보를 사용합니다. 주고받은 메일과 개발자가 보유한 의견 사본은 해당 목적에 필요한 기간 또는 법에서 정한 기간 동안 보관합니다. 불필요한 개인정보는 보내지 마세요.</p>
+<p>개인정보 관련 문의나 메일 기록의 열람, 정정 또는 삭제 요청은 아래 주소로 보내 주세요. 동의를 근거로 정보를 처리하는 경우 같은 주소로 연락하여 동의를 철회할 수 있습니다.</p>
+<p>Oleg Soloviev</p>
+<p><a href="mailto:oleg.v.soloviev@gmail.com">oleg.v.soloviev@gmail.com</a></p>
+</article>
+<article id="it" lang="it">
+<h1>Informativa sulla privacy di Tiny Hive</h1>
+<p>21 dicembre 2026</p>
+<p>Tiny Hive e il widget funzionano senza account. Il gioco non invia allo sviluppatore i salvataggi o le statistiche di gioco. Non contiene pubblicità né strumenti di analisi di terze parti e non traccia le tue attività su altre app o altri siti web.</p>
+<h2>Dati sul dispositivo</h2>
+<p>Per consentirti di riprendere la partita, Tiny Hive salva gli alveari, i nomi e la storia delle colonie, gli album, i traguardi, la data e l’ora dell’ultimo salvataggio e le impostazioni. Conserva una copia di sicurezza locale per recuperare i progressi. Puoi usare nomi di fantasia per evitare di includere dati personali.</p>
+<h2>Widget e notifiche</h2>
+<p>Il gioco conserva un’immagine dell’alveare e una copia dei dati necessari a simulare le colonie in uno spazio sul dispositivo condiviso con il widget. Chi vede lo schermo potrebbe leggere i nomi delle colonie e gli eventi. Puoi rimuovere il widget senza eliminare il gioco.</p>
+<p>I promemoria sono disattivati inizialmente. Se li attivi, il gioco chiede il permesso e programma le notifiche sul dispositivo. Puoi disattivarli nel calendario della colonia. Per revocare il permesso, vai in Impostazioni → Notifiche → Tiny Hive.</p>
+<h2>Conservazione ed eliminazione</h2>
+<p>I dati locali rimangono sul dispositivo tra una sessione e l’altra. Per cancellarli, scegli “Elimina app” nelle impostazioni dello spazio sul dispositivo. Se scegli “Disinstalla app”, i documenti e i dati vengono conservati. Lo sviluppatore non ha una copia per ripristinare i progressi.</p>
+<p>A seconda delle impostazioni, Apple può includere i dati di gioco nei backup del dispositivo. Puoi gestire separatamente i backup esistenti nelle impostazioni di iCloud o sul computer. Il gioco non sincronizza i progressi tra dispositivi.</p>
+<h2>Commenti e diritti</h2>
+<p>Se scrivi allo sviluppatore, riceverà il tuo indirizzo email, il messaggio e gli allegati. Li userà per risponderti e gestire la tua richiesta. Conserverà la corrispondenza e le proprie copie dei commenti per il tempo necessario a tale scopo o per il periodo previsto dalla legge. Evita di inviare dati personali non necessari.</p>
+<p>Contatta lo sviluppatore per domande sulla privacy o per accedere alla corrispondenza, rettificarla o cancellarla. Se il trattamento si basa sul consenso, puoi revocarlo scrivendo allo stesso indirizzo.</p>
+<p>Oleg Soloviev</p>
 <p><a href="mailto:oleg.v.soloviev@gmail.com">oleg.v.soloviev@gmail.com</a></p>
 </article>
 </main>

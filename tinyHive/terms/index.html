@@ -18,14 +18,19 @@ address { margin-top: 2em; font-style: normal }
   body { background: #0d281f; color: #fff4d7 }
   a, h1 + p { color: #ffcf70 }
 }
-html:lang(ru) #en, html:lang(en) #ru { display: none }
+article { display: none }
+html:lang(en) #en, html:lang(ru) #ru, html:lang(es) #es, html:lang(de) #de,
+html:lang(fr) #fr, html:lang(pt) #pt-BR,
+html:lang(ja) #ja, html:lang(ko) #ko, html:lang(it) #it { display: block }
 </style>
 <script>
 const languages = navigator.languages?.length ? navigator.languages : [navigator.language];
 const lang = languages.map(code => code.toLowerCase().split('-')[0])
-  .find(code => code === 'ru' || code === 'en') || 'en';
-document.documentElement.lang = lang;
-if (lang === 'ru') document.title = 'Условия использования Tiny Hive';
+  .find(code => ['ru','en','es','de','fr','pt','ja','ko','it'].includes(code)) || 'en';
+document.documentElement.lang = lang === 'pt' ? 'pt-BR' : lang;
+document.addEventListener('DOMContentLoaded', () => {
+  document.title = document.getElementById(document.documentElement.lang).querySelector('h1').textContent;
+});
 </script>
 </head>
 <body>
@@ -67,6 +72,104 @@ if (lang === 'ru') document.title = 'Условия использования T
 <h2>Обновления</h2>
 <p>Возможности игры и системные требования могут меняться. Если условия изменятся, на этой странице появится новая редакция с датой обновления.</p>
 <address>Олег Соловьев<br><a href="mailto:oleg.v.soloviev@gmail.com">oleg.v.soloviev@gmail.com</a></address>
+</article>
+<article id="es" lang="es">
+<h1>Condiciones de uso de Tiny Hive</h1>
+<p><time datetime="2026-12-21">21 de diciembre de 2026</time></p>
+<p>Tiny Hive es un juego sobre abejas silvestres. Puedes jugar sin conexión y sin crear una cuenta. El juego simplifica el crecimiento de las colonias y su respuesta a las estaciones. Para tomar decisiones sobre colmenas reales, consulta con un profesional de la apicultura.</p>
+<h2>Tus colonias y partidas guardadas</h2>
+<p>El juego guarda el progreso y una copia de seguridad en tu dispositivo. No sincroniza las colonias entre dispositivos. Para conservar el progreso, actualiza el juego sin eliminarlo. Si lo eliminas, podrías perder ambas copias. El desarrollador no tiene ninguna copia para restaurarlas.</p>
+<h2>Widget y recordatorios</h2>
+<p>Ambos son opcionales. El widget se actualiza periódicamente y los recordatorios pueden llegar con retraso. Abre el juego para ver cómo están tus colonias. La <a href="https://olegsoloviev.github.io/tinyHive/privacy/">Política de privacidad</a> explica qué guarda el juego y cómo gestionar tus datos.</p>
+<h2>Licencia y derechos</h2>
+<p>El <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Acuerdo de licencia de usuario final estándar de Apple</a> regula el uso de la versión de Tiny Hive de App Store. El desarrollador y los demás titulares conservan sus derechos sobre el código, las ilustraciones, los sonidos y los textos. Estas condiciones no limitan los derechos irrenunciables que te reconoce la legislación aplicable.</p>
+<h2>Actualizaciones</h2>
+<p>Las funciones del juego y los requisitos del sistema pueden cambiar. Si se modifican estas condiciones, se publicará aquí la versión actualizada con su fecha.</p>
+<address>Oleg Soloviev<br><a href="mailto:oleg.v.soloviev@gmail.com">oleg.v.soloviev@gmail.com</a></address>
+</article>
+<article id="de" lang="de">
+<h1>Nutzungsbedingungen für Tiny Hive</h1>
+<p><time datetime="2026-12-21">21. Dezember 2026</time></p>
+<p>Tiny Hive ist ein Spiel über wild lebende Honigbienen. Du kannst offline und ohne Konto spielen. Das Spiel stellt die Entwicklung der Völker im Jahresverlauf vereinfacht dar. Bei Fragen zu echten Bienenvölkern wende dich an eine qualifizierte Imkerin oder einen qualifizierten Imker.</p>
+<h2>Deine Völker und Spielstände</h2>
+<p>Das Spiel speichert deinen Spielstand und eine Sicherungskopie auf deinem Gerät. Es synchronisiert die Völker nicht zwischen Geräten. Installiere Updates über die bestehende App. Beim Löschen der App können beide Kopien verloren gehen. Der Entwickler hat keine Kopie zur Wiederherstellung.</p>
+<h2>Widget und Erinnerungen</h2>
+<p>Beides ist freiwillig. Das Widget wird regelmäßig aktualisiert. Erinnerungen können verspätet eintreffen. Öffne das Spiel, um nach deinen Völkern zu sehen. In der <a href="https://olegsoloviev.github.io/tinyHive/privacy/">Datenschutzerklärung</a> erfährst du, was das Spiel speichert und wie du deine Daten verwaltest.</p>
+<h2>Lizenz und Rechte</h2>
+<p>Für die Nutzung der App-Store-Version von Tiny Hive gilt der <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Standard-Endbenutzer-Lizenzvertrag von Apple</a>. Der Entwickler und andere Rechteinhaber behalten ihre Rechte an Code, Grafiken, Ton und Texten. Diese Bedingungen schränken keine unverzichtbaren gesetzlichen Rechte ein.</p>
+<h2>Aktualisierungen</h2>
+<p>Spielfunktionen und Systemanforderungen können sich ändern. Bei Änderungen dieser Bedingungen erscheint hier die aktuelle Fassung mit Datum.</p>
+<address>Oleg Soloviev<br><a href="mailto:oleg.v.soloviev@gmail.com">oleg.v.soloviev@gmail.com</a></address>
+</article>
+<article id="fr" lang="fr">
+<h1>Conditions d’utilisation de Tiny Hive</h1>
+<p><time datetime="2026-12-21">21 décembre 2026</time></p>
+<p>Tiny Hive est un jeu sur les abeilles sauvages. Vous pouvez jouer hors ligne sans créer de compte. Le jeu simplifie le développement des colonies et leur réaction aux saisons. Pour toute décision concernant des ruches réelles, consultez un spécialiste qualifié de l’apiculture.</p>
+<h2>Vos colonies et vos sauvegardes</h2>
+<p>Le jeu enregistre votre progression et une copie de secours sur votre appareil. Il ne synchronise pas les colonies entre appareils. Installez les mises à jour sans supprimer l’app pour conserver votre progression. Supprimer l’app peut effacer les deux copies. Le développeur ne dispose d’aucune copie à restaurer.</p>
+<h2>Widget et rappels</h2>
+<p>Leur utilisation est facultative. Le widget se met à jour périodiquement et les rappels peuvent arriver en retard. Ouvrez le jeu pour voir l’état de vos colonies. La <a href="https://olegsoloviev.github.io/tinyHive/privacy/">politique de confidentialité</a> explique ce que le jeu conserve et comment gérer vos données.</p>
+<h2>Licence et droits</h2>
+<p>Le <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">contrat de licence standard d’Apple pour l’utilisateur final</a> régit l’utilisation de la version de Tiny Hive distribuée sur l’App Store. Le développeur et les autres titulaires conservent leurs droits sur le code, les illustrations, les sons et les textes. Ces conditions ne limitent aucun droit auquel la loi applicable ne permet pas de renoncer.</p>
+<h2>Mises à jour</h2>
+<p>Les fonctionnalités du jeu et la configuration requise peuvent évoluer. Si ces conditions changent, la version mise à jour et sa date seront publiées ici.</p>
+<address>Oleg Soloviev<br><a href="mailto:oleg.v.soloviev@gmail.com">oleg.v.soloviev@gmail.com</a></address>
+</article>
+<article id="pt-BR" lang="pt-BR">
+<h1>Termos de uso do Tiny Hive</h1>
+<p><time datetime="2026-12-21">21 de dezembro de 2026</time></p>
+<p>Tiny Hive é um jogo sobre abelhas silvestres. Você pode jogar offline sem criar uma conta. O jogo simplifica o crescimento das colônias e a forma como elas reagem às estações. Para tomar decisões sobre colmeias reais, consulte um profissional qualificado em apicultura.</p>
+<h2>Suas colônias e seu progresso</h2>
+<p>O jogo salva o progresso e uma cópia de segurança no dispositivo. As colônias não são sincronizadas entre dispositivos. Para manter seu progresso, atualize o app sem apagá-lo. Apagar o app pode excluir as duas cópias. O desenvolvedor não tem uma cópia para restaurar.</p>
+<h2>Widget e lembretes</h2>
+<p>Ambos são opcionais. O widget é atualizado periodicamente e os lembretes podem chegar com atraso. Abra o jogo para ver como estão suas colônias. A <a href="https://olegsoloviev.github.io/tinyHive/privacy/">Política de privacidade</a> explica o que o jogo armazena e como gerenciar seus dados.</p>
+<h2>Licença e direitos</h2>
+<p>O <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Contrato de Licença de Usuário Final Padrão da Apple</a> rege o uso da versão do Tiny Hive disponível na App Store. O desenvolvedor e os demais titulares mantêm seus direitos sobre o código, as ilustrações, os sons e os textos. Estes termos não limitam direitos irrenunciáveis previstos na legislação aplicável.</p>
+<h2>Atualizações</h2>
+<p>Os recursos do jogo e os requisitos do sistema podem mudar. Se estes termos forem alterados, a versão atualizada e a data serão publicadas aqui.</p>
+<address>Oleg Soloviev<br><a href="mailto:oleg.v.soloviev@gmail.com">oleg.v.soloviev@gmail.com</a></address>
+</article>
+<article id="ja" lang="ja">
+<h1>Tiny Hive 利用規約</h1>
+<p><time datetime="2026-12-21">2026年12月21日</time></p>
+<p>Tiny Hive は野生のミツバチの暮らしを描いたゲームです。アカウントを作成せずにオフラインで遊べます。蜂群の成長や季節への反応はゲーム用に簡略化されています。実際の巣の扱いについては、養蜂の専門家にご相談ください。</p>
+<h2>蜂群とセーブデータ</h2>
+<p>ゲームの進行状況とバックアップは端末内に保存されます。端末間で蜂群のデータは同期されません。進行状況を引き継ぐにはアプリを削除せずにアップデートしてください。アプリを削除すると両方のデータが消えることがあります。開発者は復元用のコピーを保有していません。</p>
+<h2>ウィジェットとリマインダー</h2>
+<p>どちらも任意で利用できます。ウィジェットは定期的に更新されます。リマインダーは遅れて届く場合があります。蜂群の様子を確認するにはゲームを開いてください。保存される情報とその管理方法は<a href="https://olegsoloviev.github.io/tinyHive/privacy/">プライバシーポリシー</a>で説明しています。</p>
+<h2>ライセンスと権利</h2>
+<p>App Store 版 Tiny Hive の利用には<a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Apple の標準エンドユーザ使用許諾契約</a>が適用されます。コード、イラスト、音声、文章に関する権利は開発者およびその他の権利者に帰属します。本規約は、適用法により放棄できない権利を制限するものではありません。</p>
+<h2>変更について</h2>
+<p>ゲームの機能やシステム要件は変更されることがあります。規約を変更した場合は、更新日とともに新しい内容をこのページに掲載します。</p>
+<address>Oleg Soloviev<br><a href="mailto:oleg.v.soloviev@gmail.com">oleg.v.soloviev@gmail.com</a></address>
+</article>
+<article id="ko" lang="ko">
+<h1>Tiny Hive 이용 약관</h1>
+<p><time datetime="2026-12-21">2026년 12월 21일</time></p>
+<p>Tiny Hive는 야생 꿀벌의 삶을 다룬 게임입니다. 계정 없이 오프라인으로 플레이할 수 있습니다. 봉군이 성장하고 계절에 따라 달라지는 과정은 게임에 맞게 단순화했습니다. 실제 벌집에 관한 결정은 양봉 전문가와 상의하세요.</p>
+<h2>봉군과 저장 데이터</h2>
+<p>게임은 기기에 진행 상황과 백업을 저장합니다. 봉군은 기기 간에 동기화되지 않습니다. 진행 상황을 유지하려면 기존 앱을 삭제하지 말고 업데이트하세요. 앱을 삭제하면 저장 데이터와 백업이 모두 사라질 수 있습니다. 개발자는 복구용 사본을 보유하지 않습니다.</p>
+<h2>위젯과 미리 알림</h2>
+<p>두 기능 모두 선택 사항입니다. 위젯은 주기적으로 업데이트되며 미리 알림은 늦게 도착할 수 있습니다. 봉군의 상태를 확인하려면 게임을 여세요. 게임에 저장되는 정보와 데이터 관리 방법은 <a href="https://olegsoloviev.github.io/tinyHive/privacy/">개인정보 처리방침</a>에서 확인할 수 있습니다.</p>
+<h2>라이선스와 권리</h2>
+<p>App Store에서 제공되는 Tiny Hive에는 <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Apple 표준 최종 사용자 사용권 계약</a>이 적용됩니다. 코드, 그림, 소리 및 글에 대한 권리는 개발자와 기타 권리자에게 있습니다. 본 약관은 관련 법률에 따라 포기할 수 없는 권리를 제한하지 않습니다.</p>
+<h2>업데이트</h2>
+<p>게임 기능과 시스템 요구 사항은 변경될 수 있습니다. 약관이 변경되면 이 페이지에 개정 내용과 날짜가 표시됩니다.</p>
+<address>Oleg Soloviev<br><a href="mailto:oleg.v.soloviev@gmail.com">oleg.v.soloviev@gmail.com</a></address>
+</article>
+<article id="it" lang="it">
+<h1>Condizioni d’uso di Tiny Hive</h1>
+<p><time datetime="2026-12-21">21 dicembre 2026</time></p>
+<p>Tiny Hive è un gioco sulla vita delle api selvatiche. Puoi giocare offline senza creare un account. Il gioco semplifica il modo in cui le colonie crescono e reagiscono alle stagioni. Per decisioni che riguardano alveari reali, rivolgiti a un apicoltore qualificato.</p>
+<h2>Colonie e salvataggi</h2>
+<p>Il gioco salva sul dispositivo i tuoi progressi e una copia di sicurezza. Le colonie non vengono sincronizzate tra dispositivi. Per conservare i progressi, installa gli aggiornamenti senza eliminare l’app. Eliminando l’app potresti perdere entrambe le copie. Lo sviluppatore non ha una copia da ripristinare.</p>
+<h2>Widget e promemoria</h2>
+<p>Entrambi sono facoltativi. Il widget si aggiorna periodicamente e i promemoria possono arrivare in ritardo. Apri il gioco per vedere come stanno le colonie. L’<a href="https://olegsoloviev.github.io/tinyHive/privacy/">informativa sulla privacy</a> spiega quali dati vengono salvati e come gestirli.</p>
+<h2>Licenza e diritti</h2>
+<p>Alla versione di Tiny Hive distribuita tramite App Store si applica il <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">contratto standard di licenza con l’utente finale di Apple</a>. Lo sviluppatore e gli altri titolari mantengono i diritti sul codice, sulle immagini, sui suoni e sui testi. Queste condizioni non limitano i diritti irrinunciabili previsti dalla legge applicabile.</p>
+<h2>Aggiornamenti</h2>
+<p>Le funzioni di gioco e i requisiti di sistema possono cambiare. Se le condizioni cambiano, la versione aggiornata sarà pubblicata qui con la relativa data.</p>
+<address>Oleg Soloviev<br><a href="mailto:oleg.v.soloviev@gmail.com">oleg.v.soloviev@gmail.com</a></address>
 </article>
 </main>
 </body>
