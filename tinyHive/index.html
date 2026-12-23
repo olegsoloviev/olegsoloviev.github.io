@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tiny Hive: A World of Life — Wild Bee Colony Simulator</title>
+  <meta name="description" content="Follow one honeybee through a wild nest, guide a colony through winter and decide where the next swarm will live. Coming to iPhone and iPad.">
+  <meta name="theme-color" content="#18100b">
+  <link rel="canonical" href="https://olegsoloviev.github.io/tinyHive/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Tiny Hive: A World of Life">
+  <meta property="og:description" content="A quiet simulation of a wild honeybee colony for iPhone and iPad. Watch a year in the forest in 28 seconds.">
+  <meta property="og:url" content="https://olegsoloviev.github.io/tinyHive/">
+  <meta property="og:image" content="https://olegsoloviev.github.io/tinyHive/assets/oak.jpg">
+  <meta property="og:image:alt" content="A honeybee nest in a hollow oak above a spring meadow.">
+  <link rel="icon" href="assets/icon.png">
+  <link rel="stylesheet" href="hive.css">
+  <script defer src="hive.js"></script>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <a class="brand" href="#top"><img src="assets/icon.png" width="42" height="42" alt="">Tiny Hive</a>
+      <nav aria-label="Main"><a href="#life">Inside the hive</a><a href="#press">Press kit</a><a href="support/index.html">Support</a></nav>
+    </div>
+  </header>
+  <main id="top">
+    <section class="hero" aria-labelledby="name">
+      <img class="oak" src="assets/oak.jpg" srcset="assets/oak-small.jpg 900w, assets/oak.jpg 1920w" sizes="(max-width: 760px) 100vw, 72vw" alt="Golden comb and bees framed by the branches of a hollow oak, with a sunlit meadow beyond." fetchpriority="high">
+      <div class="wrap">
+        <p class="label">Coming to iPhone &amp; iPad</p>
+        <h1 id="name">Tiny Hive.</h1>
+        <p class="tagline">A whole world of life.</p>
+        <p class="intro">Follow a single honeybee through a wild nest. Help her colony grow, gather food and survive its first winter.</p>
+        <a class="button" id="watch" href="assets/TinyHive-iPhone.mp4"><svg viewBox="0 0 16 16" width="17" height="17" aria-hidden="true"><path fill="currentColor" d="M3 1L15 8 3 15Z"/></svg>Watch the trailer <span>0:28</span></a>
+      </div>
+    </section>
+    <section class="wrap chapter" id="life">
+      <p class="label">Inside the hive</p>
+      <h2>It starts with one bee.</h2>
+      <div class="gallery">
+        <article>
+          <a href="assets/worker.jpg"><img src="assets/worker.jpg" width="830" height="1107" loading="lazy" alt="Enlarge the iPad view of a nurse bee feeding a larva"></a>
+          <h3>Follow her day</h3>
+          <p>Tap a worker to see what she’s doing. Hide the controls and follow her across the comb, listening to the rain and the hum of wings.</p>
+        </article>
+        <article>
+          <a href="assets/map.jpg"><img src="assets/map.jpg" width="830" height="1107" loading="lazy" alt="Enlarge the flight map with the colony’s foraging sites"></a>
+          <h3>Read the forest</h3>
+          <p>Flowers run low in a dry summer. Should the foragers favor nectar for winter stores or pollen to feed the next generation?</p>
+        </article>
+        <article>
+          <a href="assets/home.jpg"><img src="assets/home.jpg" width="830" height="1107" loading="lazy" alt="Enlarge the old oak colony with room for new cells beneath the comb"></a>
+          <h3>Make room for a swarm</h3>
+          <p>When the old queen leaves with a swarm, let them fly free or settle them in a nearby hollow. Up to three colonies can share the forest.</p>
+        </article>
+      </div>
+      <aside><h3>Between visits</h3><p>Keep a window into the nest on your Home Screen with the Hive Life widget. Choose whether time carries on, slows down or stops while you’re away.</p></aside>
+    </section>
+    <section id="press">
+      <div class="wrap press">
+        <div>
+          <p class="label">For the press</p>
+          <h2>Tiny Hive press kit</h2>
+          <p>Download game screenshots, artwork, the app icon, a fact sheet and the press announcement in English.</p>
+          <a class="button" href="assets/Tiny-Hive-Press.zip" download>Download press kit <span>ZIP · 58 MB</span></a>
+        </div>
+        <div class="files">
+          <a href="assets/Tiny-Hive-Facts.pdf">Game facts <span>PDF · 1.2 MB</span></a>
+          <a href="assets/TinyHive-iPhone.mp4" download>iPhone trailer <span>MP4 · 36 MB</span></a>
+          <a href="assets/TinyHive-iPad.mp4" download>iPad trailer <span>MP4 · 37 MB</span></a>
+          <p>Press inquiries<br><a href="mailto:oleg.v.soloviev@gmail.com">oleg.v.soloviev@gmail.com</a></p>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap"><a href="../index.html">Oleg Soloviev</a><nav aria-label="Footer"><a href="support/index.html">Support</a><a href="privacy/index.html">Privacy</a><a href="terms/index.html">Terms</a></nav></footer>
+  <dialog aria-label="Tiny Hive trailer">
+    <form method="dialog"><button aria-label="Close trailer" autofocus>×</button></form>
+    <video controls playsinline preload="none" aria-label="A year in the colony, with forest sounds and no dialogue" aria-describedby="scenes"></video>
+    <p id="scenes">Spring rain, a worker on the comb, summer flowers, autumn leaves and the winter cluster. Spring returns at dusk.</p>
+  </dialog>
+</body>
+</html>
