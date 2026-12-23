@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tiny Hive Support</title>
+<style>
+* { box-sizing: border-box }
+body { margin: 0; background: #f9f7ef; color: #143a2f; font: 17px/1.6 system-ui, sans-serif }
+main { max-width: 740px; margin: auto; padding: 32px min(6%, 44px) 72px }
+h1, h2 { line-height: 1.2; text-wrap: balance }
+h1 { font-size: clamp(1.7rem, 5vw, 2.3rem); margin-bottom: .4em }
+h2 { font-size: 1.3rem; margin-top: 1.6em }
+a, h1 + p { color: #81500a }
+a { overflow-wrap: anywhere; text-underline-offset: .16em }
+address { margin-top: 2em; font-style: normal }
+@media (prefers-color-scheme: dark) {
+  body { background: #0d281f; color: #fff4d7 }
+  a, h1 + p { color: #ffcf70 }
+}
+article { display: none }
+html:lang(en) #en, html:lang(ru) #ru, html:lang(es) #es, html:lang(de) #de,
+html:lang(fr) #fr, html:lang(pt) #pt-BR,
+html:lang(ja) #ja, html:lang(ko) #ko, html:lang(it) #it { display: block }
+</style>
+<script>
+const languages = navigator.languages?.length ? navigator.languages : [navigator.language];
+const lang = languages.map(code => code.toLowerCase().split('-')[0])
+  .find(code => ['ru','en','es','de','fr','pt','ja','ko','it'].includes(code)) || 'en';
+document.documentElement.lang = lang === 'pt' ? 'pt-BR' : lang;
+document.addEventListener('DOMContentLoaded', () => {
+  document.title = document.getElementById(document.documentElement.lang).querySelector('h1').textContent;
+});
+</script>
+</head>
+<body>
+<main>
+<header><strong>Tiny Hive</strong></header>
+<article id="en" lang="en">
+<h1>Tiny Hive Support</h1>
+<p>Describe what happened and include your device model, system version and game version. Your progress is stored locally. Please contact us before deleting the game.</p>
+<address><a href="mailto:oleg.v.soloviev@gmail.com">oleg.v.soloviev@gmail.com</a></address>
+<h2>How do I see honey stores on the widget?</h2>
+<p>Touch and hold the widget, edit it and turn on “Show summary”.</p>
+<p><a href="../privacy/">Privacy</a> · <a href="../terms/">Terms</a></p>
+</article>
+<article id="ru" lang="ru">
+<h1>Поддержка Tiny Hive</h1>
+<p>Опишите, что произошло, укажите модель устройства, версии системы и игры. Прогресс хранится на устройстве. Свяжитесь с нами до удаления игры.</p>
+<address><a href="mailto:oleg.v.soloviev@gmail.com">oleg.v.soloviev@gmail.com</a></address>
+<h2>Как увидеть запасы мёда в виджете?</h2>
+<p>Нажмите и удерживайте виджет, откройте его настройки и включите «Показывать сводку».</p>
+<p><a href="../privacy/">Конфиденциальность</a> · <a href="../terms/">Условия</a></p>
+</article>
+<article id="de" lang="de">
+<h1>Hilfe zu Tiny Hive</h1>
+<p>Beschreibe das Problem und nenne Gerätemodell, System- und Spielversion. Dein Spielstand ist lokal gespeichert. Melde dich bitte bei uns, bevor du das Spiel löschst.</p>
+<address><a href="mailto:oleg.v.soloviev@gmail.com">oleg.v.soloviev@gmail.com</a></address>
+<h2>Wie sehe ich die Honigvorräte im Widget?</h2>
+<p>Halte das Widget gedrückt, bearbeite es und aktiviere „Übersicht anzeigen“.</p>
+<p><a href="../privacy/">Datenschutz</a> · <a href="../terms/">Nutzungsbedingungen</a></p>
+</article>
+<article id="fr" lang="fr">
+<h1>Assistance Tiny Hive</h1>
+<p>Décrivez le problème et précisez le modèle de votre appareil ainsi que les versions du système et du jeu. Votre progression est enregistrée sur l’appareil. Contactez-nous avant de supprimer le jeu.</p>
+<address><a href="mailto:oleg.v.soloviev@gmail.com">oleg.v.soloviev@gmail.com</a></address>
+<h2>Comment voir les réserves de miel sur le widget ?</h2>
+<p>Maintenez le doigt sur le widget, modifiez-le et activez « Afficher le résumé ».</p>
+<p><a href="../privacy/">Confidentialité</a> · <a href="../terms/">Conditions</a></p>
+</article>
+<article id="es" lang="es">
+<h1>Ayuda de Tiny Hive</h1>
+<p>Describe el problema e indica el modelo del dispositivo y las versiones del sistema y del juego. El progreso se guarda en el dispositivo. Escríbenos antes de eliminar el juego.</p>
+<address><a href="mailto:oleg.v.soloviev@gmail.com">oleg.v.soloviev@gmail.com</a></address>
+<h2>¿Cómo veo las reservas de miel en el widget?</h2>
+<p>Mantén pulsado el widget, edítalo y activa «Mostrar resumen».</p>
+<p><a href="../privacy/">Privacidad</a> · <a href="../terms/">Condiciones</a></p>
+</article>
+<article id="pt-BR" lang="pt-BR">
+<h1>Suporte do Tiny Hive</h1>
+<p>Descreva o problema e informe o modelo do aparelho e as versões do sistema e do jogo. Seu progresso fica salvo no aparelho. Fale conosco antes de apagar o jogo.</p>
+<address><a href="mailto:oleg.v.soloviev@gmail.com">oleg.v.soloviev@gmail.com</a></address>
+<h2>Como ver as reservas de mel no widget?</h2>
+<p>Toque e segure o widget, edite-o e ative “Mostrar resumo”.</p>
+<p><a href="../privacy/">Privacidade</a> · <a href="../terms/">Termos</a></p>
+</article>
+<article id="it" lang="it">
+<h1>Assistenza Tiny Hive</h1>
+<p>Descrivi il problema e indica il modello del dispositivo e le versioni del sistema e del gioco. I progressi sono salvati sul dispositivo. Contattaci prima di eliminare il gioco.</p>
+<address><a href="mailto:oleg.v.soloviev@gmail.com">oleg.v.soloviev@gmail.com</a></address>
+<h2>Come posso vedere le scorte di miele nel widget?</h2>
+<p>Tieni premuto il widget, modificalo e attiva “Mostra riepilogo”.</p>
+<p><a href="../privacy/">Privacy</a> · <a href="../terms/">Condizioni</a></p>
+</article>
+<article id="ja" lang="ja">
+<h1>Tiny Hive サポート</h1>
+<p>発生した問題、端末の機種、OSとゲームのバージョンをお知らせください。進行状況は端末に保存されるため、ゲームを削除する前にご相談ください。</p>
+<address><a href="mailto:oleg.v.soloviev@gmail.com">oleg.v.soloviev@gmail.com</a></address>
+<h2>ウィジェットで蜂蜜の蓄えを見るには？</h2>
+<p>ウィジェットを長押しして編集し、「概要を表示」をオンにします。</p>
+<p><a href="../privacy/">プライバシー</a> · <a href="../terms/">利用規約</a></p>
+</article>
+<article id="ko" lang="ko">
+<h1>Tiny Hive 고객 지원</h1>
+<p>문제 상황과 기기 모델, 운영 체제 및 게임 버전을 알려 주세요. 진행 상황은 기기에 저장되므로 게임을 삭제하기 전에 문의해 주세요.</p>
+<address><a href="mailto:oleg.v.soloviev@gmail.com">oleg.v.soloviev@gmail.com</a></address>
+<h2>위젯에서 꿀 비축량을 보려면 어떻게 하나요?</h2>
+<p>위젯을 길게 눌러 편집한 다음 ‘요약 보기’ 옵션을 켜세요.</p>
+<p><a href="../privacy/">개인정보 처리방침</a> · <a href="../terms/">이용 약관</a></p>
+</article>
+</main>
+</body>
+</html>
